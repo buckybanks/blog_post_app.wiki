@@ -1,0 +1,1 @@
+Welcome to my first post! This is my blog post app. It's going to contain all of my thoughts stored categorically, historically and alphabetically. 
